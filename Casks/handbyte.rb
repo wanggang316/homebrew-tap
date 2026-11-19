@@ -9,8 +9,8 @@
 # Sparkle updates the app in place after install; `auto_updates true` tells
 # Homebrew not to report that as drift.
 cask "handbyte" do
-  version "0.2.1"
-  sha256 "f2212c0d86d505777b32829e9f6ae4d1745985148d565b262755827b0d7d3928"
+  version "0.2.2"
+  sha256 "5a2823ab4c4bb260638892810661b56c14008bcb54be305dcdc6452f9dd4c54f"
 
   url "https://github.com/wanggang316/handbyte-macos/releases/download/v#{version}/Handbyte-#{version}.dmg",
       verified: "github.com/wanggang316/handbyte-macos/"
@@ -19,7 +19,7 @@ cask "handbyte" do
   homepage "https://handbyte.gumpw.com"
 
   livecheck do
-    url "https://handbyte.gumpw.com/appcast.xml"
+    url "https://github.com/wanggang316/handbyte-macos/releases/latest/download/appcast.xml"
     strategy :sparkle
   end
 
