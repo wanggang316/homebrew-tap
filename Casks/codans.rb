@@ -9,8 +9,8 @@
 # Sparkle handles in-app updates after install; `auto_updates true` tells
 # Homebrew not to flag the post-Sparkle on-disk version as drift.
 cask "codans" do
-  version "0.12.1"
-  sha256 "fdd4238631b3481b1f670b22f34a10e1fa73a74051637846d0e315c984b9028f"
+  version "0.13.0"
+  sha256 "4ca4f008e4d32e96f0cad46d1386816db6fe74290e8a8cf48d9ba9d60a1d2f94"
 
   url "https://github.com/wanggang316/codans/releases/download/v#{version}/Codans-#{version}.dmg",
       verified: "github.com/wanggang316/codans/"
