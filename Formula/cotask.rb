@@ -4,7 +4,7 @@
 class Cotask < Formula
   desc "Command-line client and agent daemon for the Cotask task manager"
   homepage "https://github.com/wanggang316/cotask"
-  version "0.1.1"
+  version "0.1.2"
 
   livecheck do
     url "https://github.com/wanggang316/cotask/releases"
@@ -14,23 +14,23 @@ class Cotask < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wanggang316/cotask/releases/download/cli-v0.1.1/cotask_0.1.1_darwin_arm64.tar.gz"
-      sha256 "3c6403b3be7d9b99bbce9f8dfd87db75d9b4560f7597a2c8683e658c5b25f561"
+      url "https://github.com/wanggang316/cotask/releases/download/cli-v0.1.2/cotask_0.1.2_darwin_arm64.tar.gz"
+      sha256 "49b043f382cab8e2ba899e7e4a8f96fa3835288b439c91cf6f24f5f49cf8ead8"
     end
     on_intel do
-      url "https://github.com/wanggang316/cotask/releases/download/cli-v0.1.1/cotask_0.1.1_darwin_amd64.tar.gz"
-      sha256 "baa662e6809713824a4a7811fd507b046d07e00a16fa01ddc3cc0428efe4b1d0"
+      url "https://github.com/wanggang316/cotask/releases/download/cli-v0.1.2/cotask_0.1.2_darwin_amd64.tar.gz"
+      sha256 "218e0a1a3afa900b869811567d96375a562a73f0924c3d4f476b75ba95793374"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wanggang316/cotask/releases/download/cli-v0.1.1/cotask_0.1.1_linux_arm64.tar.gz"
-      sha256 "04f3244252615eb1d2e9d4c8f44a13390f8ec0493c4ca13e370a4502ebacef3d"
+      url "https://github.com/wanggang316/cotask/releases/download/cli-v0.1.2/cotask_0.1.2_linux_arm64.tar.gz"
+      sha256 "fb5027c5f319d44fabba734fc0d284bc0e647c9eb5127f9ab783447b379bee30"
     end
     on_intel do
-      url "https://github.com/wanggang316/cotask/releases/download/cli-v0.1.1/cotask_0.1.1_linux_amd64.tar.gz"
-      sha256 "d3b380e61e65d45da319ddcbd71adfdb1b49f097bd9a0be586abdfbddb00ba91"
+      url "https://github.com/wanggang316/cotask/releases/download/cli-v0.1.2/cotask_0.1.2_linux_amd64.tar.gz"
+      sha256 "224384f89d95a2ea5104c7d74860db8e945be14fdfe2eefb7d9ef210cff8960b"
     end
   end
 
